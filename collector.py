@@ -501,6 +501,9 @@ def main():
         "domains": [{"id": d["id"], "name_ar": d["name_ar"], "rows": counts.get(d["id"], 0)}
                     for d in cfg["domains"]],
         "last_run": run_report,
+        "status": ("blocked" if (len(new_rows) == 0 and any(
+            "not a bot" in (e.get("error") or "") or "RequestBlocked" in (e.get("error") or "")
+            for e in run_report["errors"])) else "ok"),
         "runs": len(manifest["runs"]),
     }
     os.makedirs(os.path.join(HERE, "docs"), exist_ok=True)
@@ -544,9 +547,8 @@ def process_video(vid, cand, dom, known_hashes):
             except Exception:
                 pass
     text = clean_text(text)
-    if len(text) < MIN_CHARS:
-        return None, None
-    if dom.get("require_arabic") and arabic_ratio(text) < 0.25:
+    has_text = len(text) >= MIN_CHARS
+    if has_text and dom.get("require_arabic") and arabic_ratio(text) < 0.25:
         return None, None
 
     title = (meta.get("title") or cand.get("title") or page.get("title") or "").strip()
@@ -568,8 +570,15 @@ def process_video(vid, cand, dom, known_hashes):
     duration = meta.get("duration") or cand.get("duration") or 0
     description = (meta.get("description") or page.get("description") or "")[:4000]
 
-    sh = simhash(text)
-    if near_dup(sh, known_hashes):
+    # a silent video is still a real collected item: keep metadata with
+    # transcript_source "none" so nothing looks invented.
+    if not has_text:
+        if not (title and channel and published):
+            return None, None
+        text = ""
+        src = "none"
+    sh = simhash(text) if text else 0
+    if text and near_dup(sh, known_hashes):
         return None, None
 
     row = {

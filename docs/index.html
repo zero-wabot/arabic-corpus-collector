@@ -55,6 +55,11 @@ async function load() {
       `<tr><td>${d.name_ar}</td><td class="${d.rows?'rows':'zero'}">${(d.rows||0).toLocaleString('en-US')}</td></tr>`
     ).join('');
     document.getElementById('rows').innerHTML = rows || '<tr><td colspan="2">مفيش داتا لسه</td></tr>';
+    if (s.status === 'blocked') {
+      document.getElementById('updated').textContent =
+        'متحظر: يوتيوب رافض التحميل من سيرفرات الداتا سنتر · آخر محاولة ' +
+        new Date(s.updated_at).toLocaleString('ar-EG');
+    }
     const lr = s.last_run || {};
     document.getElementById('foot').innerHTML =
       `آخر دورة: ${lr.new_rows||0} صف جديد · ` +
