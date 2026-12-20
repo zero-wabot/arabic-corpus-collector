@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "domains": [
+    {
+      "id": "sign_language",
+      "name_ar": "لغة الإشارة المصرية",
+      "priority": 1,
+      "require_arabic": false,
+      "queries": [
+        "لغة الإشارة المصرية",
+        "تعلم لغة الإشارة",
+        "لغة الإشارة العربية",
+        "قاموس لغة الإشارة",
+        "حروف لغة الإشارة",
+        "إشارات لغة الإشارة للمبتدئين",
+        "Egyptian Sign Language",
+        "Arabic sign language lesson",
+        "لغة الإشارة الصم",
+        "اشارات الصم"
+      ],
+      "channels": []
+    },
+    {
+      "id": "medicine",
+      "name_ar": "الطب",
+      "priority": 2,
+      "require_arabic": false,
+      "queries": [
+        "محاضرات كلية الطب بالعربي",
+        "شرح طب بالعربي",
+        "تشريح جسم الإنسان بالعربي",
+        "أمراض وعلاج بالعربي",
+        "medical lectures arabic"
+      ],
+      "channels": []
+    },
+    {
+      "id": "arabic",
+      "name_ar": "اللغة العربية",
+      "priority": 3,
+      "require_arabic": true,
+      "queries": [
+        "قواعد اللغة العربية",
+        "شرح النحو العربي",
+        "الإعراب في اللغة العربية",
+        "البلاغة العربية شرح",
+        "الصرف والتحويل شرح",
+        "arabic grammar arabic language"
+      ],
+      "channels": []
+    },
+    {
+      "id": "trading",
+      "name_ar": "التداول",
+      "priority": 4,
+      "require_arabic": false,
+      "queries": [
+        "تداول الفوركس للمبتدئين",
+        "التحليل الفني بالعربي",
+        "تداول العملات الرقمية بالعربي",
+        "استراتيجيات التداول شرح",
+        "forex trading arabic course"
+      ],
+      "channels": []
+    },
+    {
+      "id": "investing",
+      "name_ar": "الاستثمار",
+      "priority": 5,
+      "require_arabic": false,
+      "queries": [
+        "الاستثمار في الأسهم للمبتدئين",
+        "صناديق الاستثمار شرح",
+        "الاستثمار في البورصة المصرية",
+        "investing basics arabic",
+        "الاستثمار طويل المدى"
+      ],
+      "channels": []
+    },
+    {
+      "id": "programming",
+      "name_ar": "البرمجة",
+      "priority": 6,
+      "require_arabic": false,
+      "queries": [
+        "تعلم البرمجة من الصفر بالعربي",
+        "بايثون بالعربي للمبتدئين",
+        "جافاسكريبت بالعربي شرح",
+        "python tutorial arabic",
+        "هياكل البيانات والخوارزميات بالعربي"
+      ],
+      "channels": []
+    },
+    {
+      "id": "entrepreneurship",
+      "name_ar": "ريادة الأعمال",
+      "priority": 7,
+      "require_arabic": false,
+      "queries": [
+        "ريادة الأعمال بالعربي",
+        "كيف تبدأ مشروع صغير",
+        "بناء شركة ناشئة",
+        "startup arabic podcast",
+        "دراسة جدوى مشروع"
+      ],
+      "channels": []
+    }
+  ]
+}

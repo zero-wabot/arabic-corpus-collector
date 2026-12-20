@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZERO — جمع الداتا</title>
+<style>
+  :root { --bg:#0d1117; --card:#161b22; --line:#30363d; --txt:#e6edf3; --dim:#8b949e; --ok:#3fb950; }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:18px; background:var(--bg); color:var(--txt);
+         font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif; }
+  h1 { font-size:20px; margin:0 0 4px; }
+  .sub { color:var(--dim); font-size:13px; margin-bottom:16px; }
+  .total { background:var(--card); border:1px solid var(--line); border-radius:12px;
+           padding:16px; margin-bottom:14px; }
+  .total .n { font-size:38px; font-weight:700; color:var(--ok); line-height:1; }
+  .total .l { color:var(--dim); font-size:13px; margin-top:6px; }
+  table { width:100%; border-collapse:collapse; background:var(--card);
+          border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+  td, th { padding:11px 13px; text-align:right; font-size:14px; border-bottom:1px solid var(--line); }
+  th { color:var(--dim); font-weight:500; font-size:12px; }
+  tr:last-child td { border-bottom:none; }
+  .rows { font-weight:700; color:var(--ok); }
+  .zero { color:var(--dim); font-weight:400; }
+  .foot { color:var(--dim); font-size:12px; margin-top:14px; line-height:1.7; }
+  a { color:#58a6ff; }
+</style>
+</head>
+<body>
+<h1>جمع الداتا — ZERO</h1>
+<div class="sub" id="updated">بيقرأ…</div>
+
+<div class="total">
+  <div class="n" id="total">0</div>
+  <div class="l">صف فيه نص حقيقي من فيديو حقيقي</div>
+</div>
+
+<table>
+  <thead><tr><th>المجال</th><th>الصفوف</th></tr></thead>
+  <tbody id="rows"><tr><td colspan="2">…</td></tr></tbody>
+</table>
+
+<div class="foot" id="foot"></div>
+
+<script>
+async function load() {
+  try {
+    const r = await fetch('stats.json?ts=' + Date.now(), {cache:'no-store'});
+    const s = await r.json();
+    document.getElementById('total').textContent = (s.total_rows||0).toLocaleString('en-US');
+    document.getElementById('updated').textContent =
+      'آخر تحديث: ' + new Date(s.updated_at).toLocaleString('ar-EG') +
+      ' · عدد الدورات: ' + (s.runs||0);
+    const rows = (s.domains||[]).map(d =>
+      `<tr><td>${d.name_ar}</td><td class="${d.rows?'rows':'zero'}">${(d.rows||0).toLocaleString('en-US')}</td></tr>`
+    ).join('');
+    document.getElementById('rows').innerHTML = rows || '<tr><td colspan="2">مفيش داتا لسه</td></tr>';
+    const lr = s.last_run || {};
+    document.getElementById('foot').innerHTML =
+      `آخر دورة: ${lr.new_rows||0} صف جديد · ` +
+      `<a href="${s.dataset}" target="_blank" rel="noopener">الداتاسيت الخاص على Hugging Face</a><br>` +
+      `كل صف فيه: الرابط، القناة، تاريخ النشر، النص، ومصدر النص.`;
+  } catch (e) {
+    document.getElementById('updated').textContent = 'تعذر قراءة الإحصائيات';
+  }
+}
+load();
+setInterval(load, 60000);
+</script>
+</body>
+</html>
