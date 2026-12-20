@@ -1,1 +1,57 @@
-{"updated_at":"","dataset":"https://huggingface.co/datasets/zero6555/arabic-corpus","total_rows":0,"domains":[],"last_run":{},"runs":0}
+{
+ "updated_at": "2026-12-20T21:47:59.797113Z",
+ "dataset": "https://huggingface.co/datasets/zero6555/arabic-corpus",
+ "total_rows": 0,
+ "domains": [
+  {
+   "id": "sign_language",
+   "name_ar": "لغة الإشارة المصرية",
+   "rows": 0
+  },
+  {
+   "id": "medicine",
+   "name_ar": "الطب",
+   "rows": 0
+  },
+  {
+   "id": "arabic",
+   "name_ar": "اللغة العربية",
+   "rows": 0
+  },
+  {
+   "id": "trading",
+   "name_ar": "التداول",
+   "rows": 0
+  },
+  {
+   "id": "investing",
+   "name_ar": "الاستثمار",
+   "rows": 0
+  },
+  {
+   "id": "programming",
+   "name_ar": "البرمجة",
+   "rows": 0
+  },
+  {
+   "id": "entrepreneurship",
+   "name_ar": "ريادة الأعمال",
+   "rows": 0
+  }
+ ],
+ "last_run": {
+  "run_id": "20261220T214057Z",
+  "started": "2026-12-20T21:40:58.247466Z",
+  "domains": {
+   "sign_language": {
+    "new": 0,
+    "candidates": 145
+   }
+  },
+  "errors": [],
+  "finished": "2026-12-20T21:47:59.538029Z",
+  "new_rows": 0,
+  "counts": {}
+ },
+ "runs": 1
+}
