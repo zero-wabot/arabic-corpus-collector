@@ -1,90 +1,90 @@
 {
- "updated_at": "2026-12-21T07:48:06.364097Z",
+ "updated_at": "2026-12-21T09:21:39.017578Z",
  "dataset": "https://huggingface.co/datasets/zero6555/arabic-corpus",
- "total_rows": 43,
+ "total_rows": 50,
  "domains": [
   {
    "id": "sign_language",
    "name_ar": "لغة الإشارة المصرية",
-   "rows": 6
+   "rows": 7
   },
   {
    "id": "medicine",
    "name_ar": "الطب",
-   "rows": 7
+   "rows": 8
   },
   {
    "id": "arabic",
    "name_ar": "اللغة العربية",
-   "rows": 7
+   "rows": 8
   },
   {
    "id": "trading",
    "name_ar": "التداول",
-   "rows": 7
+   "rows": 8
   },
   {
    "id": "investing",
    "name_ar": "الاستثمار",
-   "rows": 6
+   "rows": 7
   },
   {
    "id": "programming",
    "name_ar": "البرمجة",
-   "rows": 5
+   "rows": 6
   },
   {
    "id": "entrepreneurship",
    "name_ar": "ريادة الأعمال",
-   "rows": 5
+   "rows": 6
   }
  ],
  "last_run": {
-  "run_id": "20261221T074310Z",
-  "started": "2026-12-21T07:43:10.971435Z",
+  "run_id": "20261221T092051Z",
+  "started": "2026-12-21T09:20:51.599755Z",
   "domains": {
    "sign_language": {
-    "new": 0,
-    "candidates": 13
+    "new": 1,
+    "candidates": 27
    },
    "medicine": {
     "new": 1,
-    "candidates": 58
+    "candidates": 150
    },
    "arabic": {
     "new": 1,
-    "candidates": 57
+    "candidates": 154
    },
    "trading": {
     "new": 1,
-    "candidates": 57
+    "candidates": 152
    },
    "investing": {
-    "new": 0,
-    "candidates": 51
+    "new": 1,
+    "candidates": 132
    },
    "programming": {
-    "new": 0,
-    "candidates": 15
+    "new": 1,
+    "candidates": 123
    },
    "entrepreneurship": {
-    "new": 0,
-    "candidates": 13
+    "new": 1,
+    "candidates": 131
    }
   },
   "errors": [],
-  "finished": "2026-12-21T07:48:05.847910Z",
-  "new_rows": 3,
+  "finished": "2026-12-21T09:21:38.710757Z",
+  "new_rows": 7,
   "counts": {
-   "sign_language": 6,
-   "medicine": 7,
-   "arabic": 7,
-   "trading": 7,
-   "investing": 6,
-   "programming": 5,
-   "entrepreneurship": 5
+   "sign_language": 7,
+   "medicine": 8,
+   "arabic": 8,
+   "trading": 8,
+   "investing": 7,
+   "programming": 6,
+   "entrepreneurship": 6
   }
  },
  "status": "ok",
- "runs": 8
+ "runs": 9
 }
