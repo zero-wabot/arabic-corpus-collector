@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T19:57:50.416244Z",
+ "updated_at": "2026-12-25T20:57:11.466924Z",
  "dataset": "https://huggingface.co/datasets/zero6555/arabic-corpus",
  "total_rows": 7,
  "domains": [
@@ -40,32 +40,32 @@
   }
  ],
  "last_run": {
-  "run_id": "20261225T195401Z",
-  "started": "2026-12-25T19:54:02.022651Z",
+  "run_id": "20261225T205402Z",
+  "started": "2026-12-25T20:54:02.375988Z",
   "domains": {
    "sign_language": {
     "new": 1,
-    "candidates": 143
+    "candidates": 145
    },
    "medicine": {
     "new": 1,
-    "candidates": 162
+    "candidates": 156
    },
    "arabic": {
     "new": 1,
-    "candidates": 160
+    "candidates": 161
    },
    "trading": {
     "new": 1,
-    "candidates": 167
+    "candidates": 168
    },
    "investing": {
     "new": 1,
-    "candidates": 171
+    "candidates": 172
    },
    "programming": {
     "new": 1,
-    "candidates": 161
+    "candidates": 158
    },
    "entrepreneurship": {
     "new": 1,
@@ -73,7 +73,7 @@
    }
   },
   "errors": [],
-  "finished": "2026-12-25T19:57:19.980933Z",
+  "finished": "2026-12-25T20:57:11.042591Z",
   "new_rows": 7,
   "counts": {
    "sign_language": 1,
