@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T04:14:21.899731Z",
+ "updated_at": "2026-12-26T05:08:15.367000Z",
  "dataset": "https://huggingface.co/datasets/zero6555/arabic-corpus",
  "total_rows": 4,
  "domains": [
@@ -11,7 +11,7 @@
   {
    "id": "medicine",
    "name_ar": "الطب",
-   "rows": 1
+   "rows": 0
   },
   {
    "id": "arabic",
@@ -31,7 +31,7 @@
   {
    "id": "programming",
    "name_ar": "البرمجة",
-   "rows": 0
+   "rows": 1
   },
   {
    "id": "entrepreneurship",
@@ -40,45 +40,45 @@
   }
  ],
  "last_run": {
-  "run_id": "20261226T040045Z",
-  "started": "2026-12-26T04:00:46.062914Z",
+  "run_id": "20261226T050011Z",
+  "started": "2026-12-26T05:00:11.867661Z",
   "domains": {
    "sign_language": {
     "new": 1,
-    "candidates": 36
+    "candidates": 38
    },
    "medicine": {
-    "new": 1,
-    "candidates": 72
+    "new": 0,
+    "candidates": 39
    },
    "arabic": {
     "new": 0,
-    "candidates": 44
+    "candidates": 43
    },
    "trading": {
     "new": 0,
-    "candidates": 49
+    "candidates": 48
    },
    "investing": {
     "new": 1,
-    "candidates": 50
+    "candidates": 83
    },
    "programming": {
-    "new": 0,
-    "candidates": 37
+    "new": 1,
+    "candidates": 121
    },
    "entrepreneurship": {
     "new": 1,
-    "candidates": 54
+    "candidates": 85
    }
   },
   "errors": [],
-  "finished": "2026-12-26T04:14:01.184755Z",
+  "finished": "2026-12-26T05:08:13.496643Z",
   "new_rows": 4,
   "counts": {
    "sign_language": 1,
-   "medicine": 1,
    "investing": 1,
+   "programming": 1,
    "entrepreneurship": 1
   }
  },
