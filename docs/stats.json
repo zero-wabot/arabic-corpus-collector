@@ -1,90 +1,90 @@
 {
- "updated_at": "2026-12-29T19:19:49.671586Z",
+ "updated_at": "2026-12-29T20:11:11.156399Z",
  "dataset": "https://huggingface.co/datasets/zero6555/arabic-corpus",
- "total_rows": 195,
+ "total_rows": 202,
  "domains": [
   {
    "id": "sign_language",
    "name_ar": "لغة الإشارة المصرية",
-   "rows": 28
+   "rows": 29
   },
   {
    "id": "medicine",
    "name_ar": "الطب",
-   "rows": 28
+   "rows": 29
   },
   {
    "id": "arabic",
    "name_ar": "اللغة العربية",
-   "rows": 27
+   "rows": 28
   },
   {
    "id": "trading",
    "name_ar": "التداول",
-   "rows": 28
+   "rows": 29
   },
   {
    "id": "investing",
    "name_ar": "الاستثمار",
-   "rows": 28
+   "rows": 29
   },
   {
    "id": "programming",
    "name_ar": "البرمجة",
-   "rows": 28
+   "rows": 29
   },
   {
    "id": "entrepreneurship",
    "name_ar": "ريادة الأعمال",
-   "rows": 28
+   "rows": 29
   }
  ],
  "last_run": {
-  "run_id": "20261229T191412Z",
-  "started": "2026-12-29T19:14:12.575287Z",
+  "run_id": "20261229T200530Z",
+  "started": "2026-12-29T20:05:30.536482Z",
   "domains": {
    "sign_language": {
     "new": 1,
-    "candidates": 101
+    "candidates": 99
    },
    "medicine": {
     "new": 1,
-    "candidates": 100
+    "candidates": 96
    },
    "arabic": {
     "new": 1,
-    "candidates": 99
+    "candidates": 95
    },
    "trading": {
     "new": 1,
-    "candidates": 96
+    "candidates": 90
    },
    "investing": {
     "new": 1,
-    "candidates": 100
+    "candidates": 96
    },
    "programming": {
     "new": 1,
-    "candidates": 88
+    "candidates": 82
    },
    "entrepreneurship": {
     "new": 1,
-    "candidates": 97
+    "candidates": 96
    }
   },
   "errors": [],
-  "finished": "2026-12-29T19:19:49.213738Z",
+  "finished": "2026-12-29T20:10:44.077051Z",
   "new_rows": 7,
   "counts": {
-   "sign_language": 28,
-   "medicine": 28,
-   "arabic": 27,
-   "trading": 28,
-   "investing": 28,
-   "programming": 28,
-   "entrepreneurship": 28
+   "sign_language": 29,
+   "medicine": 29,
+   "arabic": 28,
+   "trading": 29,
+   "investing": 29,
+   "programming": 29,
+   "entrepreneurship": 29
   }
  },
  "status": "ok",
- "runs": 30
+ "runs": 31
 }
