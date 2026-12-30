@@ -1,63 +1,63 @@
 {
- "updated_at": "2026-12-30T13:21:16.903401Z",
+ "updated_at": "2026-12-30T14:22:32.777319Z",
  "dataset": "https://huggingface.co/datasets/zero6555/arabic-corpus",
- "total_rows": 290,
+ "total_rows": 297,
  "domains": [
   {
    "id": "sign_language",
    "name_ar": "لغة الإشارة المصرية",
-   "rows": 42
+   "rows": 43
   },
   {
    "id": "medicine",
    "name_ar": "الطب",
-   "rows": 41
+   "rows": 42
   },
   {
    "id": "arabic",
    "name_ar": "اللغة العربية",
-   "rows": 41
+   "rows": 42
   },
   {
    "id": "trading",
    "name_ar": "التداول",
-   "rows": 41
+   "rows": 42
   },
   {
    "id": "investing",
    "name_ar": "الاستثمار",
-   "rows": 42
+   "rows": 43
   },
   {
    "id": "programming",
    "name_ar": "البرمجة",
-   "rows": 41
+   "rows": 42
   },
   {
    "id": "entrepreneurship",
    "name_ar": "ريادة الأعمال",
-   "rows": 42
+   "rows": 43
   }
  ],
  "last_run": {
-  "run_id": "20261230T131742Z",
-  "started": "2026-12-30T13:17:43.283543Z",
+  "run_id": "20261230T141757Z",
+  "started": "2026-12-30T14:17:57.678845Z",
   "domains": {
    "sign_language": {
     "new": 1,
-    "candidates": 90
+    "candidates": 98
    },
    "medicine": {
     "new": 1,
-    "candidates": 86
+    "candidates": 80
    },
    "arabic": {
     "new": 1,
-    "candidates": 82
+    "candidates": 81
    },
    "trading": {
     "new": 1,
-    "candidates": 67
+    "candidates": 82
    },
    "investing": {
     "new": 1,
@@ -69,22 +69,22 @@
    },
    "entrepreneurship": {
     "new": 1,
-    "candidates": 82
+    "candidates": 80
    }
   },
   "errors": [],
-  "finished": "2026-12-30T13:20:50.448442Z",
+  "finished": "2026-12-30T14:22:32.369987Z",
   "new_rows": 7,
   "counts": {
-   "sign_language": 42,
-   "medicine": 41,
-   "arabic": 41,
-   "trading": 41,
-   "investing": 42,
-   "programming": 41,
-   "entrepreneurship": 42
+   "sign_language": 43,
+   "medicine": 42,
+   "arabic": 42,
+   "trading": 42,
+   "investing": 43,
+   "programming": 42,
+   "entrepreneurship": 43
   }
  },
  "status": "ok",
- "runs": 46
+ "runs": 47
 }
