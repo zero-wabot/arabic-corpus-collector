@@ -1,90 +1,90 @@
 {
- "updated_at": "2026-12-30T14:22:32.777319Z",
+ "updated_at": "2026-12-30T16:09:31.220146Z",
  "dataset": "https://huggingface.co/datasets/zero6555/arabic-corpus",
- "total_rows": 297,
+ "total_rows": 304,
  "domains": [
   {
    "id": "sign_language",
    "name_ar": "لغة الإشارة المصرية",
-   "rows": 43
+   "rows": 44
   },
   {
    "id": "medicine",
    "name_ar": "الطب",
-   "rows": 42
+   "rows": 43
   },
   {
    "id": "arabic",
    "name_ar": "اللغة العربية",
-   "rows": 42
+   "rows": 43
   },
   {
    "id": "trading",
    "name_ar": "التداول",
-   "rows": 42
+   "rows": 43
   },
   {
    "id": "investing",
    "name_ar": "الاستثمار",
-   "rows": 43
+   "rows": 44
   },
   {
    "id": "programming",
    "name_ar": "البرمجة",
-   "rows": 42
+   "rows": 43
   },
   {
    "id": "entrepreneurship",
    "name_ar": "ريادة الأعمال",
-   "rows": 43
+   "rows": 44
   }
  ],
  "last_run": {
-  "run_id": "20261230T141757Z",
-  "started": "2026-12-30T14:17:57.678845Z",
+  "run_id": "20261230T160349Z",
+  "started": "2026-12-30T16:03:50.318299Z",
   "domains": {
    "sign_language": {
     "new": 1,
-    "candidates": 98
+    "candidates": 89
    },
    "medicine": {
     "new": 1,
-    "candidates": 80
+    "candidates": 84
    },
    "arabic": {
     "new": 1,
-    "candidates": 81
+    "candidates": 79
    },
    "trading": {
     "new": 1,
-    "candidates": 82
+    "candidates": 73
    },
    "investing": {
     "new": 1,
-    "candidates": 80
+    "candidates": 77
    },
    "programming": {
     "new": 1,
-    "candidates": 70
+    "candidates": 69
    },
    "entrepreneurship": {
     "new": 1,
-    "candidates": 80
+    "candidates": 79
    }
   },
   "errors": [],
-  "finished": "2026-12-30T14:22:32.369987Z",
+  "finished": "2026-12-30T16:09:00.725358Z",
   "new_rows": 7,
   "counts": {
-   "sign_language": 43,
-   "medicine": 42,
-   "arabic": 42,
-   "trading": 42,
-   "investing": 43,
-   "programming": 42,
-   "entrepreneurship": 43
+   "sign_language": 44,
+   "medicine": 43,
+   "arabic": 43,
+   "trading": 43,
+   "investing": 44,
+   "programming": 43,
+   "entrepreneurship": 44
   }
  },
  "status": "ok",
- "runs": 47
+ "runs": 48
 }
