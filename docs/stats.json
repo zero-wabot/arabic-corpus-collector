@@ -1,67 +1,67 @@
 {
- "updated_at": "2026-12-31T14:21:35.434023Z",
+ "updated_at": "2026-12-31T15:16:35.241612Z",
  "dataset": "https://huggingface.co/datasets/zero6555/arabic-corpus",
- "total_rows": 423,
+ "total_rows": 430,
  "domains": [
   {
    "id": "sign_language",
    "name_ar": "لغة الإشارة المصرية",
-   "rows": 61
+   "rows": 62
   },
   {
    "id": "medicine",
    "name_ar": "الطب",
-   "rows": 60
+   "rows": 61
   },
   {
    "id": "arabic",
    "name_ar": "اللغة العربية",
-   "rows": 60
+   "rows": 61
   },
   {
    "id": "trading",
    "name_ar": "التداول",
-   "rows": 61
+   "rows": 62
   },
   {
    "id": "investing",
    "name_ar": "الاستثمار",
-   "rows": 61
+   "rows": 62
   },
   {
    "id": "programming",
    "name_ar": "البرمجة",
-   "rows": 59
+   "rows": 60
   },
   {
    "id": "entrepreneurship",
    "name_ar": "ريادة الأعمال",
-   "rows": 61
+   "rows": 62
   }
  ],
  "last_run": {
-  "run_id": "20261231T141647Z",
-  "started": "2026-12-31T14:16:47.936619Z",
+  "run_id": "20261231T151009Z",
+  "started": "2026-12-31T15:10:09.672978Z",
   "domains": {
    "sign_language": {
     "new": 1,
-    "candidates": 89
+    "candidates": 96
    },
    "medicine": {
     "new": 1,
-    "candidates": 62
+    "candidates": 63
    },
    "arabic": {
     "new": 1,
-    "candidates": 63
+    "candidates": 64
    },
    "trading": {
     "new": 1,
-    "candidates": 39
+    "candidates": 40
    },
    "investing": {
     "new": 1,
-    "candidates": 64
+    "candidates": 63
    },
    "programming": {
     "new": 1,
@@ -69,22 +69,22 @@
    },
    "entrepreneurship": {
     "new": 1,
-    "candidates": 65
+    "candidates": 64
    }
   },
   "errors": [],
-  "finished": "2026-12-31T14:21:34.896101Z",
+  "finished": "2026-12-31T15:16:04.784376Z",
   "new_rows": 7,
   "counts": {
-   "sign_language": 61,
-   "medicine": 60,
-   "arabic": 60,
-   "trading": 61,
-   "investing": 61,
-   "programming": 59,
-   "entrepreneurship": 61
+   "sign_language": 62,
+   "medicine": 61,
+   "arabic": 61,
+   "trading": 62,
+   "investing": 62,
+   "programming": 60,
+   "entrepreneurship": 62
   }
  },
  "status": "ok",
- "runs": 68
+ "runs": 69
 }
