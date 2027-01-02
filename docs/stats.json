@@ -1,12 +1,12 @@
 {
- "updated_at": "2027-01-02T03:03:00.425226Z",
+ "updated_at": "2027-01-02T04:04:23.743012Z",
  "dataset": "https://huggingface.co/datasets/zero6555/arabic-corpus",
- "total_rows": 632,
+ "total_rows": 634,
  "domains": [
   {
    "id": "sign_language",
    "name_ar": "لغة الإشارة المصرية",
-   "rows": 91
+   "rows": 92
   },
   {
    "id": "medicine",
@@ -36,16 +36,16 @@
   {
    "id": "entrepreneurship",
    "name_ar": "ريادة الأعمال",
-   "rows": 91
+   "rows": 92
   }
  ],
  "last_run": {
-  "run_id": "20270102T030030Z",
-  "started": "2027-01-02T03:00:31.113959Z",
+  "run_id": "20270102T040230Z",
+  "started": "2027-01-02T04:02:30.818136Z",
   "domains": {
    "sign_language": {
     "new": 1,
-    "candidates": 12
+    "candidates": 29
    },
    "medicine": {
     "new": 0,
@@ -53,38 +53,38 @@
    },
    "arabic": {
     "new": 0,
-    "candidates": 3
+    "candidates": 2
    },
    "trading": {
-    "new": 1,
-    "candidates": 14
+    "new": 0,
+    "candidates": 2
    },
    "investing": {
-    "new": 1,
-    "candidates": 16
+    "new": 0,
+    "candidates": 9
    },
    "programming": {
     "new": 0,
     "candidates": 0
    },
    "entrepreneurship": {
-    "new": 0,
-    "candidates": 0
+    "new": 1,
+    "candidates": 22
    }
   },
   "errors": [],
-  "finished": "2027-01-02T03:02:52.116701Z",
-  "new_rows": 3,
+  "finished": "2027-01-02T04:04:14.561690Z",
+  "new_rows": 2,
   "counts": {
-   "sign_language": 91,
+   "sign_language": 92,
    "medicine": 89,
    "arabic": 90,
    "trading": 91,
    "investing": 92,
    "programming": 88,
-   "entrepreneurship": 91
+   "entrepreneurship": 92
   }
  },
  "status": "ok",
- "runs": 102
+ "runs": 103
 }
